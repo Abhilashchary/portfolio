@@ -1,7 +1,7 @@
-import json, pathlib, urllib.request, datetime
+import os, json, pathlib, urllib.request, datetime
 rows=[]
 for page in range(1,21):
-    req=urllib.request.Request(f"https://api.github.com/users/Abhilashchary/repos?per_page=100&page={page}",headers={"User-Agent":"Portfolio"})
+    req=urllib.request.Request(f"https://api.github.com/users/Abhilashchary/repos?per_page=100&page={page}",headers={"User-Agent":"Portfolio", **({"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"]} if os.getenv("GITHUB_TOKEN") else {})})
     with urllib.request.urlopen(req,timeout=25) as response:
         batch=json.load(response)
     if not isinstance(batch,list): raise ValueError("Invalid repository response")
