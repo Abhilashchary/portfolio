@@ -31,3 +31,5 @@
 #featured summary{color:var(--gold)}
 #featured .preview-actions a{background:var(--gold);color:#17130c}
 #featured .billing-flagship .project-art>img{height:clamp(260px,42vh,380px);width:100%;object-fit:contain;max-height:none}
+
+.archive-project{min-width:0;overflow-wrap:anywhere}.archive-project h3{font-size:1.15rem;line-height:1.35;margin-bottom:8px}.visibility-label{display:inline-block;font-size:.75rem;color:var(--gold);border:1px solid var(--line);border-radius:4px;padding:2px 8px}.archive-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.85rem}.archive-private-heading{margin-top:28px}@media(pointer:fine){body{cursor:url('../assets/hand-of-king.svg') 3 2,auto}a,button,summary,[role=button]{cursor:url('../assets/hand-of-king.svg') 3 2,pointer}input,textarea,[contenteditable=true]{cursor:text}}
