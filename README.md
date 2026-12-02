@@ -95,6 +95,14 @@ Browser smoke tests run through the validation workflow.
 
 The scoped GitHub Actions token is used server-side. No private source or credentials belong in public data. Workflow badges report execution status, not guaranteed availability of every upstream service.
 
+## 🔎 Search engine optimization
+
+- Name-focused title and description, canonical URL and explicit indexing directives.
+- Connected Schema.org Person, WebSite and ProfilePage structured data.
+- Open Graph and Twitter Card metadata for social sharing.
+- XML sitemap and crawler guidance file. GitHub Pages project-site robots.txt is not a substitute for domain-root crawler rules.
+- Google Search Console ownership verification, indexing and Lighthouse scores require independent checks.
+
 ## 🚀 Deployment
 
 GitHub Pages serves the main branch. The site uses versioned frontend asset URLs and can retrieve refreshed public data from raw GitHub endpoints. External embeds may be restricted by their hosting providers; direct launch links remain available.
