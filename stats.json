@@ -20,6 +20,8 @@
     "updated": null
   },
   "codeforces": {
-    "updated": null
+    "updated": null,
+    "rating": 918,
+    "status": "manual"
   }
 }
