@@ -1,0 +1,329 @@
+{
+  "updated": "2026-12-02T09:03:30.935188+00:00",
+  "repositories": [
+    {
+      "name": "portfolio",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-10-24T18:36:33Z",
+      "pushed_at": "2026-12-02T09:03:27Z"
+    },
+    {
+      "name": "Abhilashchary",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-09-29T14:13:12Z",
+      "pushed_at": "2026-12-02T08:34:59Z"
+    },
+    {
+      "name": "CryptoLang",
+      "description": "CNS & CD ",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-09-14T16:42:29Z",
+      "pushed_at": "2026-09-14T17:26:57Z"
+    },
+    {
+      "name": "code-resol-vault",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-11-22T17:23:18Z",
+      "pushed_at": "2026-07-04T07:39:41Z"
+    },
+    {
+      "name": "hyperweb-ai-studio",
+      "description": "IOMP MADE FOR NEHA",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-04-13T10:17:22Z",
+      "pushed_at": "2026-04-13T10:11:27Z"
+    },
+    {
+      "name": "DS-mini-project-undo-redo-",
+      "description": null,
+      "language": "C++",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-03-25T17:40:47Z",
+      "pushed_at": "2026-03-25T17:41:25Z"
+    },
+    {
+      "name": "quick-bite-hub",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-03-25T06:24:41Z",
+      "pushed_at": "2026-03-25T06:37:58Z"
+    },
+    {
+      "name": "aromi-wellness-companion",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-03-10T04:24:44Z",
+      "pushed_at": "2026-03-10T04:05:37Z"
+    },
+    {
+      "name": "algomind",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-10-14T06:53:27Z",
+      "pushed_at": "2026-03-08T08:52:39Z"
+    },
+    {
+      "name": "silver-jubilee-invitation",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-03-10T08:33:51Z",
+      "pushed_at": "2026-03-05T16:23:21Z"
+    },
+    {
+      "name": "transcription-data-ingestion",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-02-19T07:21:09Z",
+      "pushed_at": "2026-02-19T07:18:22Z"
+    },
+    {
+      "name": "BIRTHDAY-TEMPLATE",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-02-18T04:55:35Z",
+      "pushed_at": "2026-02-18T06:48:19Z"
+    },
+    {
+      "name": "Hybrid-Defect-Prediction",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-01-31T18:10:44Z",
+      "pushed_at": "2026-01-31T18:13:20Z"
+    },
+    {
+      "name": "battery-beast",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-01-23T15:31:19Z",
+      "pushed_at": "2026-01-23T15:58:01Z"
+    },
+    {
+      "name": "forgery-detector-ss",
+      "description": "ARUN-IOMP",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2026-04-13T09:44:25Z",
+      "pushed_at": "2026-01-22T12:25:33Z"
+    },
+    {
+      "name": "type-master-flutter",
+      "description": null,
+      "language": "Dart",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-10-11T17:00:35Z",
+      "pushed_at": "2025-10-11T17:04:28Z"
+    },
+    {
+      "name": "resol-typer",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-10-11T16:02:21Z",
+      "pushed_at": "2025-10-11T16:51:15Z"
+    },
+    {
+      "name": "ip_geo_explorer",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-10-09T17:49:28Z",
+      "pushed_at": "2025-10-10T05:28:50Z"
+    },
+    {
+      "name": "news-app",
+      "description": null,
+      "language": null,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-10-06T17:39:08Z",
+      "pushed_at": "2025-10-06T17:39:08Z"
+    },
+    {
+      "name": "DEVOPS-DAILY",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-09-24T14:46:04Z",
+      "pushed_at": "2025-09-24T16:03:56Z"
+    },
+    {
+      "name": "AI-ML-DROPOUT_PREDICTOR-ORG",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-09-21T11:20:21Z",
+      "pushed_at": "2025-09-21T16:33:39Z"
+    },
+    {
+      "name": "BLOG_PLATFORM",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-09-16T18:20:33Z",
+      "pushed_at": "2025-09-21T13:37:33Z"
+    },
+    {
+      "name": "AI_BASED_DROP_OUT_PREDICTION_TOOL",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-09-20T08:36:13Z",
+      "pushed_at": "2025-09-21T06:09:52Z"
+    },
+    {
+      "name": "OIB-SI",
+      "description": "OASIS INFO BYTE  SIP INTERNSHIP",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-09-20T09:32:00Z",
+      "pushed_at": "2025-09-20T09:32:56Z"
+    },
+    {
+      "name": "RESUME",
+      "description": "MY RESUME/CODE_RESOL",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-09-01T16:53:10Z",
+      "pushed_at": "2025-09-01T16:53:29Z"
+    },
+    {
+      "name": "KESH",
+      "description": "TP",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2025-02-15T04:40:32Z",
+      "pushed_at": "2025-07-31T09:17:34Z"
+    },
+    {
+      "name": "communicationskills",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-09-04T15:46:50Z",
+      "pushed_at": "2025-07-31T07:15:54Z"
+    },
+    {
+      "name": "Forgery-detector",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-09-08T16:33:22Z",
+      "pushed_at": "2025-07-24T10:12:09Z"
+    },
+    {
+      "name": "chatbot_php_dictionary",
+      "description": null,
+      "language": "PHP",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-04-10T07:09:35Z",
+      "pushed_at": "2025-04-10T07:10:47Z"
+    },
+    {
+      "name": "RTRP-CMRTC",
+      "description": "VIRAT ENTERPPRIESES",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2025-02-13T08:49:47Z",
+      "pushed_at": "2025-02-13T08:53:08Z"
+    },
+    {
+      "name": "supermarketbillingsystem",
+      "description": null,
+      "language": "Java",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-11-18T06:29:01Z",
+      "pushed_at": "2024-11-18T06:30:42Z"
+    },
+    {
+      "name": "web-currency-converter",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-11-18T06:23:20Z",
+      "pushed_at": "2024-11-18T06:26:58Z"
+    },
+    {
+      "name": "currency-converter",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-11-18T06:18:50Z",
+      "pushed_at": "2024-11-18T06:20:22Z"
+    },
+    {
+      "name": "speech-to-text",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-11-18T06:14:13Z",
+      "pushed_at": "2024-11-18T06:16:21Z"
+    },
+    {
+      "name": "matchmaker-game",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-11-18T06:09:07Z",
+      "pushed_at": "2024-11-18T06:11:13Z"
+    },
+    {
+      "name": "ONLINEAUCTION-MINI-PROJECT-IN-JAVA",
+      "description": null,
+      "language": "Java",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "created_at": "2024-10-18T07:28:22Z",
+      "pushed_at": "2024-10-18T07:38:29Z"
+    }
+  ]
+}
