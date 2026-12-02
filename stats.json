@@ -3,25 +3,31 @@
     "public": 36,
     "private": 11,
     "total": 47,
-    "updated": null
+    "updated": null,
+    "status": "manual",
+    "privateStatus": "manual"
   },
   "leetcode": {
     "rating": 1863,
-    "top": 5.93,
-    "updated": null
+    "top": 6.03,
+    "updated": "2026-12-02T08:45:36+00:00",
+    "status": "synced"
   },
   "codechef": {
     "rating": 1656,
-    "updated": null
+    "updated": null,
+    "status": "manual"
   },
   "smart": {
     "rank": 486,
     "score": 85240,
-    "updated": null
+    "updated": null,
+    "status": "manual"
   },
   "codeforces": {
-    "updated": null,
+    "updated": "2026-12-02T08:45:36+00:00",
     "rating": 918,
-    "status": "manual"
+    "status": "synced",
+    "maxRating": 966
   }
 }
