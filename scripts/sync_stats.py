@@ -12,11 +12,11 @@ def update(key,fn):
     try:
         values=fn()
         d[key].update(values,updated=now,status="synced")
-    except Exception:
+    except Exception as exc:
         d[key]["status"]="cached" if d[key].get("updated") else "manual"
-        print(key+": unavailable; retained previous values")
+        print(key+": unavailable; retained previous values ("+type(exc).__name__+")")
 def github():
-    user=get("https://api.github.com/users/Abhilashchary")
+    user=get("https://api.github.com/users/Abhilashchary",token=os.getenv("GITHUB_TOKEN"))
     public=user["public_repos"]
     assert isinstance(public,int) and public>=0
     return {"public":public,"followers":user["followers"]}
