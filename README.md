@@ -36,7 +36,7 @@ Run `python3 -m http.server 8000` and open http://localhost:8000. Edit flagship 
 
 ## Automation and privacy
 
-GitHub Actions attempts GitHub, LeetCode and Codeforces refreshes every six hours. The workflow uses its scoped GitHub token; no credentials are shipped to the browser. CodeChef, Smart Interviews and private counts remain manual. Public metadata only is cached. Private source and confidential records must not be published. Live links are retained when external sites block embedding.
+GitHub Actions attempts GitHub, LeetCode and Codeforces refreshes weekly on Sundays. The workflow uses its scoped GitHub token; no credentials are shipped to the browser. CodeChef, Smart Interviews and private counts remain manual. Public metadata only is cached. Private source and confidential records must not be published. Live links are retained when external sites block embedding.
 
 ## Deployment
 
